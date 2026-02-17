@@ -1,0 +1,20 @@
+# Node/JS
+node_modules/
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+dist/
+build/
+.next/
+.nuxt/
+.vite/
+coverage/
+.env
+.env.*
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
